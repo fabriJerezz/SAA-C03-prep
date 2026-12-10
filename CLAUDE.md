@@ -4,6 +4,9 @@ Repo de estudio grupal para la certificación AWS Certified Solutions Architect 
 
 - `README.md`: roadmap semana a semana, del 14 de diciembre de 2026 al examen en marzo de 2027.
 - `guia-examen.md`: resumen de la guía oficial v1.1, servicios dentro y fuera del alcance, y cruce con el roadmap.
+- `ecosistema-aws.md`: cuentas (AWS, Builder ID, Certification), Skill Builder, consola y otras herramientas.
+- `cheatsheet-servicios.md`: mapa Mermaid, diagramas de arquitecturas típicas y tablas de servicios por categoría.
+- `simulacros/`: puntajes por dominio de cada integrante y revisión de cada simulacro.
 - Los documentos se escriben en español rioplatense. Los nombres de servicios y los términos técnicos quedan en inglés, como en el examen.
 
 <!-- BEGIN AWS Agent Toolkit rules -->

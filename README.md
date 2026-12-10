@@ -31,6 +31,8 @@ Los apuntes se ordenan por tema y no por semana, porque los temas se vuelven a r
 SAA-C03-prep/
 ├── README.md                  # este roadmap
 ├── guia-examen.md             # resumen de la guía oficial y cruce con el roadmap
+├── ecosistema-aws.md          # cuentas, sitios, Skill Builder y formas de manejar AWS
+├── cheatsheet-servicios.md    # mapa y diagramas de los servicios del examen
 ├── comparaciones.md           # cuándo usar cada servicio frente a sus alternativas
 ├── temas/                     # un .md por tema, en el orden del roadmap (01-infra-global-iam.md, 02-ec2.md...)
 │   └── img/                   # imágenes de los temas, con el número del tema como prefijo
