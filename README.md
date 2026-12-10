@@ -57,6 +57,12 @@ Convenciones
 - Código: los labs usan Terraform o CloudFormation. El examen evalúa CloudFormation y no Terraform, así que conviene hacer al menos un lab con CloudFormation. Las políticas JSON (IAM, buckets, SCPs) van como bloques de código dentro del tema.
 - Preguntas de simulacros: anotar el tema y la regla aprendida, nunca el texto de la pregunta. Los bancos pagos no permiten copiarlo.
 
+Cómo trabajamos
+
+- Commits directos a `main`, sin pull requests. Hacer `git pull` antes de empezar a editar.
+- Cada tema lo escribe el presentador de esa sesión. Los demás suman sus notas al final del archivo, en una sección con su nombre.
+- Antes de subir un lab, probar que `terraform destroy` deja la cuenta limpia.
+
 ## Cómo funcionan las sesiones
 
 Las sesiones son de clase invertida. Cada uno mira o lee el tema antes de juntarse (unas 2 o 3 horas individuales por semana con el curso de video), y la sesión se usa para discutir, hacer el lab y practicar preguntas. Ver videos juntos es la forma más cara de usar el tiempo grupal.
